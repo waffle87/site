@@ -1,23 +1,13 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta
-      http-equiv="Content-Type"
-      content="text/html;charset=utf-8"
-    />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1"
-    />
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Artix Laptop</title>
     <script src="header.js"></script>
   </head>
   <body>
-    <a
-      style="text-decoration: none"
-      href="content.html"
-      >&lt;--</a
-    >
+    <a style="text-decoration: none" href="content.html">&lt;--</a>
     <h2>Artix Laptop</h2>
     <p><i>2024-11-19</i></p>
     <hr />
@@ -25,10 +15,7 @@
       This page covers various features, hardware, and notes of my 2015 Macbook
       Air 7,2 (A1466) running Artix Linux. This is my primary system out and
       about. My system configuration can be found
-      <a
-        href="https://git.pngu.org/dots/tree/?h=pluto"
-        target="_blank"
-        >here</a
+      <a href="https://git.pngu.org/dots/tree/?h=pluto" target="_blank">here</a
       >. The programs I use on this system can mostly found
       <a href="programs.html">here</a>.
     </p>
@@ -45,16 +32,9 @@
       <li>13" 1440x900 LCD Display</li>
       <li>2x USB 3.0, 1x SDXC Reader, 1x Thunderbolt 2</li>
       <li>
-        <a
-          href="data/mba72_lspci"
-          target="_blank"
-          ><code>lspci</code></a
+        <a href="data/mba72_lspci" target="_blank"><code>lspci</code></a
         >,
-        <a
-          href="data/mba72_lscpu"
-          target="_blank"
-          ><code>lscpu</code></a
-        >
+        <a href="data/mba72_lscpu" target="_blank"><code>lscpu</code></a>
       </li>
     </ul>
     <h4>Hardware Modifications</h4>
@@ -111,9 +91,7 @@
     <h5>Overview</h5>
     <p>
       One of the notable aspects is the fact the entire installation uses the
-      <a
-        href="https://openzfs.github.io/openzfs-docs"
-        target="_blank"
+      <a href="https://openzfs.github.io/openzfs-docs" target="_blank"
         >Z file system (ZFS)</a
       >. This poses a bit of a learning curve for first time ZFS users, however
       is ultimately very convenient for the file system and logical volume
@@ -122,8 +100,7 @@
       snapshots. I have one (root) pool that splits up the standard layout of a
       Linux system into multiple datasets:
     </p>
-    <pre
-    ><code>NAME                                  USED  AVAIL  REFER  MOUNTPOINT
+    <pre><code>NAME                                  USED  AVAIL  REFER  MOUNTPOINT
 kepler_rpool                         30.7G   904G    96K  none
 kepler_rpool/DATA                    14.3G   904G    96K  none
 kepler_rpool/DATA/default            14.3G   904G    96K  none
@@ -149,16 +126,11 @@ kepler_rpool/ROOT/default            16.4G   904G  14.3G  /</code></pre>
     <p>
       An important note about ZFS, is that is not compatible with mainline
       kernel development, and lags a couple releases behind. Check release notes
-      <a
-        href="https://github.com/openzfs/zfs/releases"
-        target="_blank"
-        >here</a
-      >
+      <a href="https://github.com/openzfs/zfs/releases" target="_blank">here</a>
       for what version ZFS is installed and pin kernel and kernel headers
       packages at something appropriate. This can be done in Pacman like:
     </p>
-    <pre
-    ><code>curl -O https://archive.archlinux.org/packages/l/linux-lts/linux-lts-6.12.74-1-x86_64.pkg.tar.zst
+    <pre><code>curl -O https://archive.archlinux.org/packages/l/linux-lts/linux-lts-6.12.74-1-x86_64.pkg.tar.zst
 curl -O https://archive.archlinux.org/packages/l/linux-lts-headers/linux-lts-headers-6.12.74-1-x86_64.pkg.tar.zst
 
 pacman -U linux-lts-6.12.74-1-x86_64.pkg.tar.zst
@@ -175,13 +147,13 @@ pacman -U linux-lts-headers-6.12.74-1-x86_64.pkg.tar.zst</code></pre>
       There have been a couple times where I need to access this system via a
       live USB environment, which is a little different than a system with a
       more typical file system. The first consideration is that the live system
-      must include ZFS utilities (<code>zfs-utils</code>) and kernel modules (<code
-        >zfs-dkms</code
-      >). These can of course be obtained in the live environment with a network
-      connection, however, the kernel driver for this laptop's network
-      controller is not part of the Linux kernel. Thus, a network connection
-      proves to be quite a hassle. Ubuntu ISO images (e.g. 24.04 LTS) include
-      both of these tools and make a suitable live environment.
+      must include ZFS utilities (<code>zfs-utils</code>) and kernel modules
+      (<code>zfs-dkms</code>). These can of course be obtained in the live
+      environment with a network connection, however, the kernel driver for this
+      laptop's network controller is not part of the Linux kernel. Thus, a
+      network connection proves to be quite a hassle. Ubuntu ISO images (e.g.
+      24.04 LTS) include both of these tools and make a suitable live
+      environment.
       <br />
       Once in the live environment and loading the ZFS kernel module, it is
       important to ensure the Ubuntu system does not write its
@@ -189,8 +161,7 @@ pacman -U linux-lts-headers-6.12.74-1-x86_64.pkg.tar.zst</code></pre>
       in this case). Import it with no cache file and to an appropriate
       temporary location:
     </p>
-    <pre
-    ><code>zpool import -f -o cachefile=none -o altroot=/mnt -R /mnt kepler_rpool</code></pre>
+    <pre><code>zpool import -f -o cachefile=none -o altroot=/mnt -R /mnt kepler_rpool</code></pre>
     <p>
       Once imported, mounted pseudo file systems and <code>chroot</code> as
       normal:
@@ -240,8 +211,7 @@ umount -a</code></pre>
             ><code>linuxx64.efi.stub</code></a
           >. Obtain this file manually from the systemd package:
         </p>
-        <pre
-        ><code>curl -O https://archive.archlinux.org/packages/s/systemd/systemd-259.1-1-x86_64.pkg.tar.zst
+        <pre><code>curl -O https://archive.archlinux.org/packages/s/systemd/systemd-259.1-1-x86_64.pkg.tar.zst
 bsdtar -xvf systemd-259.1-1-x86_64.pkg.tar.zst
 cp usr/lib/systemd/boot/efi/linuxx64.efi.stub /usr/lib/systemd/boot/efi/</code></pre>
         <p>
@@ -257,8 +227,7 @@ cp usr/lib/systemd/boot/efi/linuxx64.efi.stub /usr/lib/systemd/boot/efi/</code><
           ZFS-specific modules and files, and set the kernel command line
           parameters.
         </p>
-        <pre
-        ><code class="language-shell"># /etc/dracut.conf.d/uki_openrc_zfs.conf
+        <pre><code class="language-shell"># /etc/dracut.conf.d/uki_openrc_zfs.conf
 
 omit_dracutmodules+=" systemd-initrd systemd-networkd dracut-systemd "
 
@@ -277,8 +246,7 @@ kernel_cmdline="root=ZFS=kepler_rpool/ROOT/default ro"</code></pre>
         </p>
         <pre><code>mount /dev/sda1 /boot</code></pre>
         <p>Create the UKI (create the appropriate directories as necessary):</p>
-        <pre
-        ><code>dracut --uefi /boot/EFI/Linux/artix-zfs-linux-kver x.y.z</code></pre>
+        <pre><code>dracut --uefi /boot/EFI/Linux/artix-zfs-linux-kver x.y.z</code></pre>
         <p>
           Note, the final argument in the above (<code>x.y.z</code>) is the
           kernel version dracut will build the UKI for. This corresponds to the
@@ -298,8 +266,7 @@ kernel_cmdline="root=ZFS=kepler_rpool/ROOT/default ro"</code></pre>
           <code>efibootmgr</code>:
         </p>
 
-        <pre
-        ><code>efibootmgr --create --disk /dev/sdX --part partition_number --label "Artix Linux x.y.z" --loader 'EFI\Linux\artix-zfs-linux-kver.efi'</code></pre>
+        <pre><code>efibootmgr --create --disk /dev/sdX --part partition_number --label "Artix Linux x.y.z" --loader 'EFI\Linux\artix-zfs-linux-kver.efi'</code></pre>
         <p>
           Above, the <code>disk</code> parameter should be only the identifier
           of the entire disk (e.g. <code>sda</code>), and the
@@ -316,9 +283,7 @@ kernel_cmdline="root=ZFS=kepler_rpool/ROOT/default ro"</code></pre>
     </p>
     <ul>
       <li>
-        <a
-          href="https://github.com/Hummer12007/brightnessctl"
-          target="_blank"
+        <a href="https://github.com/Hummer12007/brightnessctl" target="_blank"
           >brightnessctl</a
         >
         <p>
@@ -334,11 +299,7 @@ bindsym XF86KbdBrightnessDown exec brightnessctl -q --device='smc::kbd_backlight
 bindsym XF86KbdBrightnessUp   exec brightnessctl -q --device='smc::kbd_backlight' set +10%</code></pre>
       </li>
       <li>
-        <a
-          href="https://github.com/linrunner/TLP"
-          target="_blank"
-          >TLP</a
-        >
+        <a href="https://github.com/linrunner/TLP" target="_blank">TLP</a>
         <p>
           A tool that helps manage and conserve power usage on laptops. Requires
           zero configuration and shows quite noticeable differences. Simply
@@ -346,9 +307,7 @@ bindsym XF86KbdBrightnessUp   exec brightnessctl -q --device='smc::kbd_backlight
         </p>
       </li>
       <li>
-        <a
-          href="https://github.com/intel/thermal_daemon"
-          target="_blank"
+        <a href="https://github.com/intel/thermal_daemon" target="_blank"
           >thermald</a
         >
         <p>
@@ -428,9 +387,7 @@ Depends = clang</code></pre>
       <code>CONFIG_EFIVAR_FS</code>
       parameter to be set, although most configurations should enable this by
       default. Install the
-      <a
-        href="https://archlinux.org/packages/?name=efivar"
-        target="_blank"
+      <a href="https://archlinux.org/packages/?name=efivar" target="_blank"
         >efivar</a
       >
       package and mount the <code>efivarfs</code> partition:
@@ -448,8 +405,7 @@ Depends = clang</code></pre>
           remain the same across most Macbooks, however one can list out
           available efivars to be sure:
         </p>
-        <pre
-        ><code>chattr -i /sys/firmware/efi/efivars/SystemAudioVolume-7c436110-ab2a-4bbb-a880-fe41995c9f82</code></pre>
+        <pre><code>chattr -i /sys/firmware/efi/efivars/SystemAudioVolume-7c436110-ab2a-4bbb-a880-fe41995c9f82</code></pre>
       </li>
       <li>
         <p>
@@ -461,13 +417,11 @@ Depends = clang</code></pre>
           >, <code>0x07</code>, to audibly play system messages/warnings. It can
           be set to null characters to silence it:
         </p>
-        <pre
-        ><code>printf "\x07\x00\x00\x00\x00" &gt; /sys/firmware/efi/efivars/SystemAudioVolume-7c436110-ab2a-4bbb-a880-fe41995c9f82</code></pre>
+        <pre><code>printf "\x07\x00\x00\x00\x00" &gt; /sys/firmware/efi/efivars/SystemAudioVolume-7c436110-ab2a-4bbb-a880-fe41995c9f82</code></pre>
       </li>
       <li>
         <p>Lastly, replace the immutable flag:</p>
-        <pre
-        ><code>chattr +i /sys/firmware/efi/efivars/SystemAudioVolume-7c436110-ab2a-4bbb-a880-fe41995c9f82</code></pre>
+        <pre><code>chattr +i /sys/firmware/efi/efivars/SystemAudioVolume-7c436110-ab2a-4bbb-a880-fe41995c9f82</code></pre>
       </li>
     </ol>
     <h3>Screenshots</h3>
@@ -496,14 +450,8 @@ Depends = clang</code></pre>
       src="https://raw.githubusercontent.com/waffle87/dots/refs/heads/kepler/.img/fuzzel.png"
       alt="fuzzel.png"
     />
-    <div
-      class="lightbox-overlay"
-      id="lightbox"
-    >
-      <img
-        src=""
-        alt="Enlarged view"
-      />
+    <div class="lightbox-overlay" id="lightbox">
+      <img src="" alt="Enlarged view" />
     </div>
     <script src="images.js"></script>
     <script src="frame.js"></script>

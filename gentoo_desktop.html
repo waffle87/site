@@ -1,23 +1,13 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta
-      http-equiv="Content-Type"
-      content="text/html;charset=utf-8"
-    />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1"
-    />
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Gentoo Desktop</title>
     <script src="header.js"></script>
   </head>
   <body>
-    <a
-      style="text-decoration: none"
-      href="content.html"
-      >&lt;--</a
-    >
+    <a style="text-decoration: none" href="content.html">&lt;--</a>
     <h2>Gentoo Desktop</h2>
     <p><i>2021-12-20</i></p>
     <hr />
@@ -25,10 +15,7 @@
       This page covers various features and notes of my AMD Desktop running
       Gentoo Linux, where the majority of my time is spent. My system
       configuration can be found
-      <a
-        href="https://git.pngu.org/dots/tree/?h=pluto"
-        target="_blank"
-        >here</a
+      <a href="https://git.pngu.org/dots/tree/?h=pluto" target="_blank">here</a
       >. The programs I use on this system can mostly be found
       <a href="programs.html">here</a>.
     </p>
@@ -41,16 +28,9 @@
       <li>MSI B550i Motherboard</li>
       <li>Intel AX200 Network/Bluetooth Controller</li>
       <li>
-        <a
-          href="data/desktop_lspci"
-          target="_blank"
-          ><code>lspci</code></a
+        <a href="data/desktop_lspci" target="_blank"><code>lspci</code></a
         >,
-        <a
-          href="data/desktop_lscpu"
-          target="_blank"
-          ><code>lscpu</code></a
-        >
+        <a href="data/desktop_lscpu" target="_blank"><code>lscpu</code></a>
       </li>
     </ul>
     <img
@@ -156,8 +136,7 @@ sys-apps/systemd-utils boot kernel-install</code></pre>
         >UKI</a
       >) can be used instead. Creates a bootable image that bundles microcode,
       initramfs, kernel image, etc. into one binary that can be exposed to BIOS
-      or another bootloader like GRUB.
-      <br /><br />
+      or another bootloader like GRUB. <br /><br />
       Configuring this is fairly straight forward.
     </p>
     <ol>
@@ -198,8 +177,7 @@ kernel_cmdline="root=UUID=883b14d7-d9aa-4b1f-b3ef-7eec02c6c5c0 ro"</code></pre>
           directly from BIOS. It is important that the ESP is mounted, so the
           EFI stub can be installed.
         </p>
-        <pre
-        ><code>efibootmgr --create --disk /dev/sdX --part partition_number --label "Gentoo Linux x.y.z" --loader 'EFI\Linux\linux-x.y.z-gentoo.efi'</code></pre>
+        <pre><code>efibootmgr --create --disk /dev/sdX --part partition_number --label "Gentoo Linux x.y.z" --loader 'EFI\Linux\linux-x.y.z-gentoo.efi'</code></pre>
         <p>
           In the above, the <code>disk</code> parameter should be only the
           identifier of the entire disk (e.g. <code>nvme0n1</code>), and the
@@ -252,14 +230,8 @@ virtual/dist-kernel</code></pre>
       src="https://raw.githubusercontent.com/waffle87/dots/refs/heads/pluto/.img/fuzzel.png"
       alt="fuzzel.png"
     />
-    <div
-      class="lightbox-overlay"
-      id="lightbox"
-    >
-      <img
-        src=""
-        alt="Enlarged view"
-      />
+    <div class="lightbox-overlay" id="lightbox">
+      <img src="" alt="Enlarged view" />
     </div>
     <script src="images.js"></script>
     <script src="frame.js"></script>

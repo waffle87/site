@@ -1,23 +1,13 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta
-      http-equiv="Content-Type"
-      content="text/html;charset=utf-8"
-    />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1"
-    />
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Programs &amp; Utilities</title>
     <script src="header.js"></script>
   </head>
   <body>
-    <a
-      style="text-decoration: none"
-      href="content.html"
-      >&lt;--</a
-    >
+    <a style="text-decoration: none" href="content.html">&lt;--</a>
     <h2>Programs &amp; Utilities</h2>
     <p><i>2026-01-17</i></p>
     <hr />
@@ -27,11 +17,7 @@
     <h3>Shell</h3>
     <ul>
       <li>
-        <a
-          href="https://github.com/sharkdp/bat"
-          target="_blank"
-          >bat</a
-        >
+        <a href="https://github.com/sharkdp/bat" target="_blank">bat</a>
         <p>
           A <code>cat</code> alternative with line numbers and syntax
           highlighting. The
@@ -45,11 +31,7 @@
 alias cat="bat --paging=never"</code></pre>
       </li>
       <li>
-        <a
-          href="https://direnv.net"
-          target="_blank"
-          >direnv</a
-        >
+        <a href="https://direnv.net" target="_blank">direnv</a>
         <p>
           Allows for a shell script to be run upon entering a directory. This is
           particularly useful for automatically activating Python virtual
@@ -64,11 +46,7 @@ alias cat="bat --paging=never"</code></pre>
 fi</code></pre>
       </li>
       <li>
-        <a
-          href="https://github.com/lsd-rs/lsd"
-          target="_blank"
-          >lsd</a
-        >
+        <a href="https://github.com/lsd-rs/lsd" target="_blank">lsd</a>
         <p>
           A <code>ls</code> alternative that mostly provides intuitive colours
           and icons. As for configuration, I found it beneficial to
@@ -87,40 +65,23 @@ fi</code></pre>
         </p>
       </li>
       <li>
-        <a
-          href="https://neovim.io"
-          target="_blank"
-          >neovim</a
-        >
+        <a href="https://neovim.io" target="_blank">neovim</a>
         <p>
           My Neovim configuration is based on
-          <a
-            href="https://nvchad.com"
-            target="_blank"
-            >Nvchad</a
-          >, and configured with my desired language servers, formatters, and
-          plugins.
-          <a
-            href="https://mason-registry.dev"
-            target="_blank"
-            >Mason</a
-          >
+          <a href="https://nvchad.com" target="_blank">Nvchad</a>, and
+          configured with my desired language servers, formatters, and plugins.
+          <a href="https://mason-registry.dev" target="_blank">Mason</a>
           serves a package manager for Neovim packages. I use the following LSPs
           in
-          <a
-            href="https://github.com/neovim/nvim-lspconfig"
-            target="_blank"
+          <a href="https://github.com/neovim/nvim-lspconfig" target="_blank"
             >nvim-lspconfig</a
           >:
         </p>
         <ul>
           <li>
             <p>
-              <a
-                href="https://clangd.llvm.org"
-                target="_blank"
-                >Clangd</a
-              >: for C/C++. Works well, despite sometimes falling over when
+              <a href="https://clangd.llvm.org" target="_blank">Clangd</a>: for
+              C/C++. Works well, despite sometimes falling over when
               interpreting division (<code>/</code>) as trying to reference a
               path. The <code>HeaderInsertion: Never</code> directive on macOS
               does not seem to work, too.
@@ -147,9 +108,7 @@ fi</code></pre>
           </li>
           <li>
             <p>
-              <a
-                href="https://docs.basedpyright.com/latest"
-                target="_blank"
+              <a href="https://docs.basedpyright.com/latest" target="_blank"
                 >Basedpyright</a
               >: for Python. Very robust and works fantastically alongside Ruff.
             </p>
@@ -165,9 +124,7 @@ fi</code></pre>
           </li>
           <li>
             <p>
-              <a
-                href="https://chipsalliance.github.io/verible"
-                target="_blank"
+              <a href="https://chipsalliance.github.io/verible" target="_blank"
                 >Verible</a
               >: for SystemVerilog and related languages. A rather robust
               package that contains linting and formatting as well.
@@ -192,35 +149,24 @@ fi</code></pre>
           </li>
           <li>
             <p>
-              <a
-                href="https://oxc.rs"
-                target="_blank"
-                >Oxfmt</a
-              >: for CSS, HTML, &amp; Markdown. Preferable over the better-known
+              <a href="https://oxc.rs" target="_blank">Oxfmt</a>: for CSS, HTML,
+              &amp; Markdown. Preferable over the better-known
               <a href="https://prettier.io">Prettier</a> or
-              <a
-                href="https://biomejs.dev"
-                target="_blank"
-                >Biome</a
-              >, being much faster. Unfortunately still depends on Node.js.
+              <a href="https://biomejs.dev" target="_blank">Biome</a>, being
+              much faster. Unfortunately still depends on Node.js.
             </p>
           </li>
           <li>
             <p>
-              <a
-                href="https://github.com/JohnnyMorganz/StyLua"
-                target="_blank"
+              <a href="https://github.com/JohnnyMorganz/StyLua" target="_blank"
                 >Stylua</a
               >: for Lua. Does what it says on the tin.
             </p>
           </li>
           <li>
             <p>
-              <a
-                href="https://docs.astral.sh/ruff"
-                target="_blank"
-                >Ruff</a
-              >: for Python. Rather robust and very fast. Capable of fixing code
+              <a href="https://docs.astral.sh/ruff" target="_blank">Ruff</a>:
+              for Python. Rather robust and very fast. Capable of fixing code
               (e.g. removing an accidental trailing semicolon), formatting code,
               and sorting Python <code>import</code>'s.
             </p>
@@ -233,19 +179,14 @@ fi</code></pre>
                 >Verible Format</a
               >: for SystemVerilog and related languages. Formatter works well,
               however disagrees with some platforms I use, such as
-              <a
-                href="https://chipdev.io"
-                target="_blank"
-                >chipdev.io</a
-              >, which requires manual intervention.
+              <a href="https://chipdev.io" target="_blank">chipdev.io</a>, which
+              requires manual intervention.
             </p>
           </li>
         </ul>
       </li>
       <li>
-        <a
-          href="https://github.com/BurntSushi/ripgrep"
-          target="_blank"
+        <a href="https://github.com/BurntSushi/ripgrep" target="_blank"
           >ripgrep</a
         >
         <p>
@@ -256,11 +197,7 @@ fi</code></pre>
         </p>
       </li>
       <li>
-        <a
-          href="https://starship.rs"
-          target="_blank"
-          >starship</a
-        >
+        <a href="https://starship.rs" target="_blank">starship</a>
         <p>
           An alternative terminal prompt to <code>$</code> that has extensive
           customisation and functionality regarding current working directory. I
@@ -268,19 +205,13 @@ fi</code></pre>
         </p>
       </li>
       <li>
-        <a
-          href="https://github.com/XAMPPRocky/tokei"
-          target="_blank"
-          >tokei</a
-        >
+        <a href="https://github.com/XAMPPRocky/tokei" target="_blank">tokei</a>
         <p>
           Counts lines of code, as well as different languages, comments, etc.
         </p>
       </li>
       <li>
-        <a
-          href="https://github.com/ajeetdsouza/zoxide"
-          target="_blank"
+        <a href="https://github.com/ajeetdsouza/zoxide" target="_blank"
           >zoxide</a
         >
         <p>
@@ -338,8 +269,7 @@ autoload -U compinit && compinit</code></pre>
             colour of the suggested text to fill may not be very readable. If
             so, set it manually at shell startup:
           </p>
-          <pre
-          ><code>export ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=#C7C7C7"</code></pre>
+          <pre><code>export ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=#C7C7C7"</code></pre>
         </li>
         <li>
           <a
@@ -362,11 +292,7 @@ autoload -U compinit && compinit</code></pre>
     </p>
     <ul>
       <li>
-        <a
-          href="https://codeberg.org/dnkl/fuzzel"
-          target="_blank"
-          >fuzzel</a
-        >
+        <a href="https://codeberg.org/dnkl/fuzzel" target="_blank">fuzzel</a>
         <p>
           Application launcher that is incredibly easy to
           <a
@@ -377,25 +303,19 @@ autoload -U compinit && compinit</code></pre>
         </p>
       </li>
       <li>
-        <a
-          href="https://gitlab.com/chinstrap/gammastep"
-          target="_blank"
+        <a href="https://gitlab.com/chinstrap/gammastep" target="_blank"
           >gammastep</a
         >
         <p>
           A fork of the
-          <a
-            href="https://github.com/jonls/redshift"
-            target="_blank"
+          <a href="https://github.com/jonls/redshift" target="_blank"
             >Redshift</a
           >
           program that adjusts screen temperature (optionally, at sunset).
           Gammastep is also Wayland-compatible. It can be enabled based on
           simply time or sunset/sunrise times in a given latitude/longitude. For
           the latter, geographical coordinates can be manually set, or
-          <a
-            href="https://github.com/erfanoabdi/geoclue"
-            target="_blank"
+          <a href="https://github.com/erfanoabdi/geoclue" target="_blank"
             >Geoclue</a
           >
           can be used to determine location automatically, which is suitable for
@@ -405,25 +325,17 @@ autoload -U compinit && compinit</code></pre>
         <pre><code>exec /usr/bin/gammastep -l 52.5200:13.4050</code></pre>
       </li>
       <li>
-        <a
-          href="https://gitlab.freedesktop.org/emersion/grim"
-          target="_blank"
+        <a href="https://gitlab.freedesktop.org/emersion/grim" target="_blank"
           >grim</a
         >
         +
-        <a
-          href="https://github.com/emersion/slurp"
-          target="_blank"
-          >slurp</a
-        >
+        <a href="https://github.com/emersion/slurp" target="_blank">slurp</a>
         <p>
           Screenshot tools that are boring and functional. Grim is the
           screenshot utility itself, while Slurp allows for selecting a region
           to capture. The combination is easily bound to Sway shortcuts to
           either copy to clipboard (see
-          <a
-            href="https://github.com/bugaevc/wl-clipboard"
-            target="_blank"
+          <a href="https://github.com/bugaevc/wl-clipboard" target="_blank"
             >wl-clipboard</a
           >), or save to <code>$XDG_PICTURES_DIR</code>, respectively:
         </p>
@@ -432,9 +344,7 @@ bindsym $mod+Shift+p exec grim -g "$(slurp)"</code></pre>
         <p></p>
       </li>
       <li>
-        <a
-          href="https://github.com/jovanlanik/gtklock"
-          target="_blank"
+        <a href="https://github.com/jovanlanik/gtklock" target="_blank"
           >gtklock</a
         >
         <p>
@@ -450,22 +360,14 @@ bindsym $mod+Shift+p exec grim -g "$(slurp)"</code></pre>
         <pre><code>bindsym $mod+Escape  exec gtklock -d</code></pre>
       </li>
       <li>
-        <a
-          href="https://sr.ht/~exec64/imv"
-          target="_blank"
-          >imv</a
-        >
+        <a href="https://sr.ht/~exec64/imv" target="_blank">imv</a>
         <p>
           An image viewer that supports the file formats I encounter, and even
           has Vim keybindings.
         </p>
       </li>
       <li>
-        <a
-          href="https://mako-project.org"
-          target="_blank"
-          >mako</a
-        >
+        <a href="https://mako-project.org" target="_blank">mako</a>
         <p>
           Notification daemon that's libnotify compatible, and easily
           <a
@@ -477,11 +379,7 @@ bindsym $mod+Shift+p exec grim -g "$(slurp)"</code></pre>
         <pre><code>exec /usr/bin/mako</code></pre>
       </li>
       <li>
-        <a
-          href="https://fonts.google.com/noto"
-          target="_blank"
-          >noto fonts</a
-        >
+        <a href="https://fonts.google.com/noto" target="_blank">noto fonts</a>
         (+ cjk &amp; emoji)
         <p>
           Incredibly widely used fonts, including support for CJK and Cyrillic
@@ -489,11 +387,7 @@ bindsym $mod+Shift+p exec grim -g "$(slurp)"</code></pre>
         </p>
       </li>
       <li>
-        <a
-          href="https://swaywm.org"
-          target="_blank"
-          >sway</a
-        >
+        <a href="https://swaywm.org" target="_blank">sway</a>
         <p>
           Rather powerful window manager. Especially appreciate the input
           <a
@@ -503,20 +397,12 @@ bindsym $mod+Shift+p exec grim -g "$(slurp)"</code></pre>
           >
           options like easily changing trackpad behaviours and switching between
           languages. Things like these are challenging on X. I use
-          <a
-            href="https://github.com/swaywm/swaybg"
-            target="_blank"
-            >swaybg</a
-          >
+          <a href="https://github.com/swaywm/swaybg" target="_blank">swaybg</a>
           to set wallpapers.
         </p>
       </li>
       <li>
-        <a
-          href="https://github.com/Alexays/Waybar"
-          target="_blank"
-          >waybar</a
-        >
+        <a href="https://github.com/Alexays/Waybar" target="_blank">waybar</a>
         <p>
           Status bar with loads of functionality.
           <a
@@ -529,19 +415,11 @@ bindsym $mod+Shift+p exec grim -g "$(slurp)"</code></pre>
         </p>
       </li>
       <li>
-        <a
-          href="https://github.com/wez/wezterm"
-          target="_blank"
-          >wezterm</a
-        >
+        <a href="https://github.com/wez/wezterm" target="_blank">wezterm</a>
         <p>
           Terminal of choice. I went back and forth between this, and
-          <a
-            href="https://git.pngu.org/st"
-            target="_blank"
-            >st</a
-          >, and while fun, st lacks Wayland and macOS support. Wezterm is
-          easily
+          <a href="https://git.pngu.org/st" target="_blank">st</a>, and while
+          fun, st lacks Wayland and macOS support. Wezterm is easily
           <a href="https://git.pngu.org/dots/tree/.config/wezterm/wezterm.lua"
             >configured</a
           >
@@ -549,11 +427,7 @@ bindsym $mod+Shift+p exec grim -g "$(slurp)"</code></pre>
         </p>
       </li>
       <li>
-        <a
-          href="https://pwmt.org/projects/zathura"
-          target="_blank"
-          >zathura</a
-        >
+        <a href="https://pwmt.org/projects/zathura" target="_blank">zathura</a>
         <p>
           PDF viewer with Vim keybindings and commands. Allows for ample
           <a
@@ -568,26 +442,16 @@ bindsym $mod+Shift+p exec grim -g "$(slurp)"</code></pre>
     <h3>System</h3>
     <ul>
       <li>
-        <a
-          href="https://chrony-project.org"
-          target="_blank"
-          >chrony</a
-        >
+        <a href="https://chrony-project.org" target="_blank">chrony</a>
         <p>
           The system clock frequently falls out of sync on some of my older
           hardware and Chrony is a solution. Enable the system service and
           select a
-          <a
-            href="https://www.ntppool.org/zone/@"
-            target="_blank"
-            >NTP pool</a
-          >.
+          <a href="https://www.ntppool.org/zone/@" target="_blank">NTP pool</a>.
         </p>
       </li>
       <li>
-        <a
-          href="https://github.com/dracut-ng/dracut-ng"
-          target="_blank"
+        <a href="https://github.com/dracut-ng/dracut-ng" target="_blank"
           >dracut</a
         >
         <p>
@@ -602,9 +466,7 @@ bindsym $mod+Shift+p exec grim -g "$(slurp)"</code></pre>
         </p>
       </li>
       <li>
-        <a
-          href="https://github.com/rhboot/efibootmgr"
-          target="_blank"
+        <a href="https://github.com/rhboot/efibootmgr" target="_blank"
           >efibootmgr</a
         >
         <p>
@@ -646,11 +508,7 @@ EnableNetworkConfiguration=true
 NameResolvingService=resolvconf</code></pre>
       </li>
       <li>
-        <a
-          href="https://github.com/Duncaen/OpenDoas"
-          target="_blank"
-          >doas</a
-        >
+        <a href="https://github.com/Duncaen/OpenDoas" target="_blank">doas</a>
         <p>
           A <code>sudo</code> alternative that is a fraction of the size of the
           traditional authentication program, and performs everything most
@@ -662,19 +520,11 @@ NameResolvingService=resolvconf</code></pre>
         <pre><code>permit persist :wheel</code></pre>
       </li>
       <li>
-        <a
-          href="https://github.com/rvaiya/keyd"
-          target="_blank"
-          >keyd</a
-        >
+        <a href="https://github.com/rvaiya/keyd" target="_blank">keyd</a>
         <p>
           Key remapping for Linux systems that's capable of reproducing much of
           my
-          <a
-            href="https://qmk.fm"
-            target="_blank"
-            >QMK</a
-          >
+          <a href="https://qmk.fm" target="_blank">QMK</a>
           configuration, which primarily includes combos, layers, home row mods,
           and more. This is certainly suitable for making my laptop's keyboard
           usable, albeit uncomfortable.
@@ -685,11 +535,7 @@ NameResolvingService=resolvconf</code></pre>
         </p>
       </li>
       <li>
-        <a
-          href="https://github.com/OpenRC/openrc"
-          target="_blank"
-          >openrc</a
-        >
+        <a href="https://github.com/OpenRC/openrc" target="_blank">openrc</a>
         <p>
           Undoubtedly my preferred init system. Incredibly reliable and not
           built such that things like reboot depend on some other program (hint
@@ -713,11 +559,7 @@ Dynamic Runlevel: hotplugged
     <h3>Development</h3>
     <ul>
       <li>
-        <a
-          href="https://github.com/rizsotto/Bear"
-          target="_blank"
-          >bear</a
-        >
+        <a href="https://github.com/rizsotto/Bear" target="_blank">bear</a>
         <p>
           The clangd language server sources a
           <code>compile_commands.json</code>
@@ -744,19 +586,11 @@ $ cat compile_commands.json
         </p>
       </li>
       <li>
-        <a
-          href="https://lldb.llvm.org"
-          target="_blank"
-          >lldb</a
-        >
+        <a href="https://lldb.llvm.org" target="_blank">lldb</a>
         <p>
           A debugger that behaves similarly to GDB, but is much more intuitive
           in my opinion. This
-          <a
-            href="https://github.com/gdbinit/lldbinit"
-            target="_blank"
-            >here</a
-          >
+          <a href="https://github.com/gdbinit/lldbinit" target="_blank">here</a>
           extends LLDB a bit by providing some graphical features and overall
           more information by default. The script lives in
           <code>~/.local/lldbinit.py</code>
@@ -765,11 +599,7 @@ $ cat compile_commands.json
         <pre><code>command script import ~/.local/lldbinit.py</code></pre>
       </li>
       <li>
-        <a
-          href="https://github.com/pkgconf/pkgconf"
-          target="_blank"
-          >pkgconf</a
-        >
+        <a href="https://github.com/pkgconf/pkgconf" target="_blank">pkgconf</a>
         <p>
           Used to automatically configure compiler and linker flags for
           libraries that need them. Helpful working on projects across different
@@ -777,11 +607,7 @@ $ cat compile_commands.json
         </p>
       </li>
       <li>
-        <a
-          href="https://github.com/astral-sh/uv"
-          target="_blank"
-          >uv</a
-        >
+        <a href="https://github.com/astral-sh/uv" target="_blank">uv</a>
         <p>
           Python installation and package manager. Incredibly fast and intuitive
           to use, and preferable to <code>pip</code> and other Python utilities.
@@ -791,29 +617,21 @@ $ cat compile_commands.json
     <h3>Miscellaneous</h3>
     <ul>
       <li>
-        <a
-          href="https://github.com/wwmm/easyeffects"
-          target="_blank"
+        <a href="https://github.com/wwmm/easyeffects" target="_blank"
           >easy effects</a
         >
         <p>
           At the desktop, I use a Schiit
-          <a
-            href="https://www.schiit.com/products/bifrost"
-            target="_blank"
+          <a href="https://www.schiit.com/products/bifrost" target="_blank"
             >Bifrost DAC</a
           >
           and
-          <a
-            href="https://www.schiit.com/products/jotunheim-3"
-            target="_blank"
+          <a href="https://www.schiit.com/products/jotunheim-3" target="_blank"
             >Jotunheim amp</a
           >
           for headphone audio. Easy Effects has a range of audio plugins,
           including a parametric equaliser.
-          <a
-            href="https://github.com/jaakkopasanen/AutoEq"
-            target="_blank"
+          <a href="https://github.com/jaakkopasanen/AutoEq" target="_blank"
             >AutoEQ</a
           >
           provides easy equalising for nearly all headphones and is a fantastic
@@ -822,29 +640,20 @@ $ cat compile_commands.json
       </li>
 
       <li>
-        <a
-          href="https://eyed3.readthedocs.io"
-          target="_blank"
-          >eyed3</a
-        >
+        <a href="https://eyed3.readthedocs.io" target="_blank">eyed3</a>
         <p>
           I keep a collection of some music, and eyeD3 allows setting the
           metadata associated a given MP3 file. It is quite robust and allows
           configuring most fields one may need:
         </p>
-        <pre
-        ><code>eyeD3 --remove-all -t="Song Title" -a="Artist" --add-image="cover.png:FRONT_COVER" audio_file.mp3</code></pre>
+        <pre><code>eyeD3 --remove-all -t="Song Title" -a="Artist" --add-image="cover.png:FRONT_COVER" audio_file.mp3</code></pre>
         <p>
           This example removes other metadata, sets the song title and artist,
           and adds a front album cover image.
         </p>
       </li>
       <li>
-        <a
-          href="https://www.imagemagick.org"
-          target="_blank"
-          >imagemagick</a
-        >
+        <a href="https://www.imagemagick.org" target="_blank">imagemagick</a>
         <p>
           I occasionally find myself in need of some sort of basic image
           manipulation, like rotating, resizing, or combining images. Searching
@@ -853,11 +662,7 @@ $ cat compile_commands.json
         </p>
       </li>
       <li>
-        <a
-          href="https://www.weechat.org"
-          target="_blank"
-          >weechat</a
-        >
+        <a href="https://www.weechat.org" target="_blank">weechat</a>
         <p>
           I am active in a few IRC channels, however not often enough to need a
           fancy GUI client. Weechat is quite configurable and easy to use, with
@@ -865,11 +670,7 @@ $ cat compile_commands.json
         </p>
       </li>
       <li>
-        <a
-          href="https://github.com/yadm-dev/yadm"
-          target="_blank"
-          >yadm</a
-        >
+        <a href="https://github.com/yadm-dev/yadm" target="_blank">yadm</a>
         <p>
           This tool (read git wrapper) keeps track of all my system
           configuration files with the ease and convenience of git. Each system

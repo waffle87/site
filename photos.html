@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Photos</title>
+    <script src="header.js"></script>
+  </head>
+  <body class="photos-page">
+    <div id="canvas" class="photo-canvas">
+      <div id="world" class="photo-world"></div>
+      <div id="canvas-message" class="photo-canvas-message"></div>
+    </div>
+    <header class="photos-header">
+      <a href="content.html">&lt;--</a>
+      <nav
+        id="breadcrumb"
+        class="photo-breadcrumb"
+        aria-label="Breadcrumb"
+      ></nav>
+    </header>
+    <div class="lightbox-overlay" id="lightbox">
+      <figure class="lightbox-figure">
+        <img src="" alt="Enlarged view" />
+        <figcaption id="lightbox-caption" class="lightbox-caption"></figcaption>
+      </figure>
+    </div>
+    <script src="photos.js"></script>
+  </body>
+</html>

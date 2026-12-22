@@ -54,6 +54,58 @@
   font-style: normal;
 }
 
+/* https://www.nordtheme.com/docs/colors-and-palettes */
+:root {
+  color-scheme: light;
+
+  --nord0: #2e3440;
+  --nord1: #3b4252;
+  --nord2: #434c5e;
+  --nord3: #4c566a;
+  --nord4: #d8dee9;
+  --nord5: #e5e9f0;
+  --nord6: #eceff4;
+  --nord7: #8fbcbb;
+  --nord8: #88c0d0;
+  --nord9: #81a1c1;
+  --nord10: #5e81ac;
+  --nord11: #bf616a;
+  --nord12: #d08770;
+  --nord13: #ebcb8b;
+  --nord14: #a3be8c;
+  --nord15: #b48ead;
+
+  --bg: var(--nord6);
+  --fg: var(--nord0);
+  --border: var(--nord4);
+  --link: var(--nord10);
+  --link-visited: var(--nord15);
+  --code-bg: var(--nord5);
+  --code-fg: var(--nord1);
+  --dot: var(--nord4);
+  --header-bg: rgba(236, 239, 244, 0.85);
+  --selection-bg: var(--nord8);
+  --selection-fg: var(--nord0);
+  --focus: var(--nord10);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: var(--nord0);
+  --fg: var(--nord4);
+  --border: var(--nord3);
+  --link: var(--nord8);
+  --link-visited: var(--nord15);
+  --code-bg: var(--nord1);
+  --code-fg: var(--nord4);
+  --dot: var(--nord3);
+  --header-bg: rgba(46, 52, 64, 0.85);
+  --selection-bg: var(--nord8);
+  --selection-fg: var(--nord0);
+  --focus: var(--nord8);
+}
+
 body {
   font-family: LiberationSerif, serif;
   font-size: 12pt;
@@ -61,6 +113,49 @@ body {
   max-width: 65%;
   margin: auto;
   padding: 15px 0px;
+  background-color: var(--bg);
+  color: var(--fg);
+}
+
+a {
+  color: var(--link);
+}
+
+a:visited {
+  color: var(--link-visited);
+}
+
+hr {
+  border-color: var(--border);
+}
+
+::selection {
+  background-color: var(--selection-bg);
+  color: var(--selection-fg);
+}
+
+.theme-toggle {
+  position: fixed;
+  top: 12px;
+  right: 16px;
+  z-index: 60;
+  padding: 6px 8px;
+  border: none;
+  border-radius: 3px;
+  background-color: var(--header-bg);
+  color: var(--link);
+  font-family: LiberationMono, monospace;
+  font-size: 12pt;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  text-decoration: underline;
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
 }
 
 .email {
@@ -78,10 +173,15 @@ code {
 }
 
 code {
-  background-color: #eeeeee;
-  color: darkgrey;
+  background-color: var(--code-bg);
+  color: var(--code-fg);
   border-radius: 3px;
   padding: 2px 4px;
+}
+
+:root .hljs {
+  background-color: var(--code-bg);
+  color: var(--code-fg);
 }
 
 pre {
@@ -143,7 +243,7 @@ body.photos-page {
   z-index: 20;
   padding: 6px 10px;
   border-radius: 3px;
-  background-color: rgba(245, 245, 245, 0.85);
+  background-color: var(--header-bg);
   pointer-events: none;
 }
 
@@ -161,8 +261,8 @@ body.photos-page {
   position: fixed;
   inset: 0;
   overflow: hidden;
-  background-color: #f5f5f5;
-  background-image: radial-gradient(#d9d9d9 1.5px, transparent 1.5px);
+  background-color: var(--bg);
+  background-image: radial-gradient(var(--dot) 1.5px, transparent 1.5px);
   background-size: 48px 48px;
   touch-action: none;
   cursor: grab;
@@ -207,7 +307,7 @@ body.photos-page {
 }
 
 .photo-item:focus-visible {
-  outline: 2px solid #555;
+  outline: 2px solid var(--focus);
   outline-offset: 2px;
 }
 
@@ -215,7 +315,7 @@ body.photos-page {
   width: 100%;
   display: block;
   object-fit: cover;
-  background-color: #eeeeee;
+  background-color: var(--code-bg);
   box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.28);
   -webkit-user-drag: none;
 }
@@ -259,7 +359,7 @@ body.photos-page {
 }
 
 .lightbox-caption {
-  color: #ffffff;
+  color: var(--nord6);
   margin-top: 10px;
   font-family: LiberationMono, monospace;
   font-size: 90%;
